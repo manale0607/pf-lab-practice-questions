@@ -1,0 +1,18 @@
+#include <stdio.h>
+int main() {
+    int arr[10], num, i, count = 0;
+    printf("Enter 10 numbers:\n");
+    for(i = 0; i < 10; i++)
+        scanf("%d", &arr[i]);
+    printf("\nEnter number to search: ");
+    scanf("%d", &num);
+    for(i = 0; i < 10; i++)
+        if(arr[i] == num)
+            count++;
+    if(count == 0)
+        printf("Number not found.\n");
+    else
+        printf("Number %d occurred %d time(s).\n", num, count);
+    return 0;
+}
+
